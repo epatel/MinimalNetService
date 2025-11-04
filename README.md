@@ -10,4 +10,13 @@ Mac [ViewController.swift](/NetServiceMac/NetServiceMac/ViewController.swift)
 
 iOS [ViewController.swift](/NetService/NetService/ViewController.swift)
 
+## Flutter Implementation
+
+A cross-platform Flutter version is also available! The Flutter implementation works on iOS, Android, macOS, Linux, and Windows.
+
+- **Publisher App:** [flutter_publisher/lib/main.dart](/flutter_publisher/lib/main.dart)
+- **Browser App:** [flutter_browser/lib/main.dart](/flutter_browser/lib/main.dart)
+
+See [FLUTTER_README.md](/FLUTTER_README.md) for setup instructions and details.
+
 Have fun.
